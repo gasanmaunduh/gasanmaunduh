@@ -23,7 +23,7 @@ I build and test small, free tweaks and utilities for iOS 15 devices — mainly 
 - Free and open where possible; original authors always credited.
 - Narrow scope: a tweak touches only the app it is meant for.
 - Tested on real hardware before it is called working.
-- No piracy, no license bypasses — just keeping old devices alive.
+
 
 ---
 
